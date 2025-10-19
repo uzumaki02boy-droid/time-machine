@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gowda's Dark Future Telling Website</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #0f0c29, #302b63, #24243e);
+      color: white;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .container {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.5);
+      text-align: center;
+      width: 320px;
+    }
+
+    img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 15px;
+      box-shadow: 0 0 20px rgba(255, 0, 0, 0.6);
+    }
+
+    h1 {
+      font-size: 1.5em;
+      margin-bottom: 20px;
+      text-shadow: 0 0 10px #ff0000;
+    }
+
+    input {
+      width: 90%;
+      padding: 8px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 8px;
+      text-align: center;
+      font-size: 1em;
+    }
+
+    button {
+      padding: 10px 20px;
+      background-color: #d40000;
+      border: none;
+      border-radius: 8px;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #ff3333;
+    }
+
+    #result {
+      margin-top: 20px;
+      font-size: 1.2em;
+      color: #ff6666;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- 🔮 Add your image here -->
+    <img src="fortune.jpg" alt="Fortune Teller Image">
+    
+    <h1>Gowda's Dark Future Telling Website</h1>
+    <input type="text" id="name" placeholder="Enter your name">
+    <input type="number" id="age" placeholder="Enter your age">
+    <button onclick="tellFuture()">Tell My Future</button>
+    <div id="result"></div>
+  </div>
+
+  <script>
+    function tellFuture() {
+      let name = document.getElementById("name").value;
+      let age = document.getElementById("age").value;
+
+      if (name === "" || age === "") {
+        document.getElementById("result").innerText = "Please enter your name and age first!";
+      } else {
+        document.getElementById("result").innerText =
+          "You will come under a truck within the next 2 days. Good luck!";
+      }
+    }
+  </script>
+</body>
+</html>
